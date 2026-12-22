@@ -13,6 +13,7 @@
     "tauri:build": "tauri build",
     "test": "vitest run",
     "typecheck": "tsc --noEmit",
+    "lint": "oxlint .",
     "test:watch": "vitest"
   },
   "license": "MIT",
@@ -32,6 +33,7 @@
     "@types/node": "catalog:",
     "@vitest/ui": "catalog:",
     "happy-dom": "catalog:",
+    "oxlint": "^1.95.0",
     "tailwindcss": "catalog:",
     "typescript": "catalog:",
     "vite": "catalog:",

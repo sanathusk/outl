@@ -4,6 +4,7 @@
   "description": "outl frontend monorepo \u2014 shared Solid+Tailwind lib consumed by mobile and desktop clients.",
   "license": "MIT",
   "scripts": {
+    "lint": "bun --filter outl-desktop lint",
     "test": "bun --filter '*' test",
     "typecheck": "bun --filter '*' typecheck"
   },

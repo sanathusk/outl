@@ -146,6 +146,10 @@ jobs:
         working-directory: crates/outl-desktop
         run: bunx tsc --noEmit
 
+      - name: Lint frontend
+        working-directory: crates/outl-desktop
+        run: bun run lint
+
       # ── Platform-specific: compile + assemble the Linux app. Mirrors
       # what the `build` matrix below does for macOS + Windows. `tauri
       # build` compiles the Rust binary itself, so there's no separate

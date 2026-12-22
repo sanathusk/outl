@@ -320,6 +320,8 @@ jobs:
           restore-keys: ${{ runner.os }}-bun-
       - name: bun install
         run: bun install --frozen-lockfile
+      - name: oxlint (outl-desktop)
+        run: bun run lint
       # Root scripts fan out over every workspace package that declares
       # the script (`bun --filter '*'`), so a new client is covered the
       # day its package.json lands — no edit here required.
